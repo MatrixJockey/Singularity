@@ -1,0 +1,18 @@
+# Ensure Python files are detected correctly
+*.py linguist-detectable=true
+*.pyw linguist-detectable=true
+
+# Ensure Swift files are detected correctly
+*.swift linguist-detectable=true
+
+# Exclude documentation from language stats (optional)
+*.md linguist-documentation=false
+
+# Exclude generated files
+*.json linguist-generated=false
+*.xcassets linguist-vendored=true
+
+# Ensure these are counted as code
+*.py linguist-language=Python
+*.swift linguist-language=Swift
+
